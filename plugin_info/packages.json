@@ -10,7 +10,8 @@
     "lsb-release" : {},
     "docker-ce" : {},
     "docker-ce-cli" : {},
-    "containerd.io" : {}
+    "containerd.io" : {},
+    "docker-compose-plugin" : {}
   },
   "post-install" : {
     "script" : "plugins/docker2/resources/post-install.sh"
